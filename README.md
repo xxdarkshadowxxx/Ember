@@ -1,4 +1,6 @@
 # Ember
+<img width="1280" height="640" alt="banner (1)" src="https://github.com/user-attachments/assets/84e15f67-cbd4-485f-a6aa-21b338d43790" />
+
 Ember is a game launcher for Windows. It gathers the games installed on your PC into one library, with artwork, details and one-click play.
 
 Features
