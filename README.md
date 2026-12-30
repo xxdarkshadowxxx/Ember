@@ -29,14 +29,6 @@
 - Start with Windows, start minimized, low memory mode
 - Export and import your settings
 
-**Updates**
-- Checks for new versions and installs them from inside the app
-
-## Install
-
-1. Download `Ember.exe` from [Releases](https://github.com/xxdarkshadowxxx/ember/releases/latest).
-2. Run it. No installer is needed.
-
 Windows 10 or 11, 64-bit. The app is not code-signed, so SmartScreen may warn you: choose **More info → Run anyway**.
 
 ## Shortcuts
